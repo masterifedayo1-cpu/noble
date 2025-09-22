@@ -1,0 +1,17 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+:root {
+    --main-color: #2E4F21;
+    --primary-color: #A0F1BD;
+    --secondary-color: #F9F9F9;
+}
+
+.navbar {
+    background-color: var(--primary-color);
+}
